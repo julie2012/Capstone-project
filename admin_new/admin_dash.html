@@ -1164,7 +1164,7 @@
             const searchInput = document.getElementById('verification-search-input');
             const searchQ = searchInput ? searchInput.value.toLowerCase() : '';
             const printButton = document.getElementById('verification-print-button');
-            const printableSections = ['Regular Section', 'STE', 'Section A', 'Section B', 'Section C', 'G11 Pool', 'STEM', 'ICT', 'EIM', 'SMAW'];
+            const printableSections = ['STE', 'Section A', 'Section B', 'Section C', 'G11 Pool', 'STEM', 'ICT', 'EIM', 'SMAW'];
             if (printButton) printButton.hidden = !printableSections.includes(currentActiveSection);
             
             const filtered = masterUsersList.filter(u => 
